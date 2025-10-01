@@ -1,0 +1,324 @@
+/* reset */
+* {margin: 0;padding: 0; box-sizing: border-box;}
+html, body, div, span, applet, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, abbr, acronym, address, big, cite, code, del, dfn, em, font, img, ins, kbd, q, s, samp, small, strike, strong, sub, sup, tt, var, b, u, i, center, dl, dt, dd, ol, ul, li, fieldset, form, label, legend, table, tbody, tfoot, thead, tr, th, td{margin:0;padding:0;}
+h1, h2, h3, h4, h5, h6 {font-weight: 700; font-size: inherit;}
+a {color: inherit; text-decoration: inherit;}
+img {vertical-align: middle;}
+a img {border: none;}
+li {list-style: none;}
+address, em, i {font-style: normal;}
+a:focus {outline: none}
+button:focus {outline: none}
+body { font-family: "noto sans KR", sans-serif;}
+
+/* header */
+.innerheader { display: flex; justify-content:space-between; padding:30px 70px 0px; font-weight:normal;}
+.innerheader .logo {padding:10px 0px 0px 20px;}
+.innerheader .gnb {display: flex; justify-content:space-between; width:40%; font-weight:bold; font-size:17px; color:#454545;}
+.innerheader .gnb li { width:60%; text-align:center; line-height:50px;}
+.innerheader .right {display: flex; position:relative; width:280px; line-height:40px; cursor: pointer;}
+.innerheader .right img {width:40px;}
+.innerheader .right li {padding:10px 20px;}
+.innerheader .right li a::before {content:''; background: #000; width:7px; height:7px; border-radius:50%; position:absolute; left:30%; top:28px; display: block;}
+.innerheader .right li a:after {content:''; background: #000; width:45px; height:3px; position:absolute; right:10%; top:25px; display: block;}
+.innerheader .right li:nth-child(2) a:after {content:''; background: #000; width:45px; height:3px; position:absolute; right:10%; top:35px; display: block;}
+
+/* visual */
+.visual .inner {padding:80px 0px 0px;}
+.visual h2 {font-size:110px; padding:0px 0px 50px 90px; font-family: "Cormorant Garamond", serif; font-weight:400; letter-spacing:-1px; line-height:1;}
+.inner h3 {font-size:30px; font-family: "Cormorant Garamond", serif; margin-bottom:30px; }
+
+/* overview */
+.overview .inner {padding:230px 100px 200px; display: flex; justify-content:space-between;}
+.overview .inner .left {width:50%;}
+.overview .inner .left h2 {font-size:110px; margin-bottom:50px; font-family: "Cormorant Garamond", serif; font-weight:400;}
+.overview .inner .left .txt {margin-bottom:50px; line-height:1.9; color:#454545; font-family: "Nanum Gothic", sans-serif; width:70%; }
+.overview .inner .right {display: flex; justify-content:flex-end; width:50%;}
+.overview .inner .right li {margin-left:10px;}
+
+/* span 공통 */
+.wrap .inner .more { display: block; width:145px; padding:13px; position: relative; z-index:1; border-radius:50px;}
+.wrap .inner .more a {line-height:1; display: block; font-size:18px; font-weight:bold; font-family:"Cormorant Garamond", serif;}
+.wrap .inner .more a:last-child {line-height:1; display: block; font-size:18px; font-weight:bold;}
+.wrap .inner .more span {position:absolute; right:15px; color:#fff;}
+.Recruit .inner .more {width:180px; position:absolute; left:-15px; top:120px; }
+.project .inner .more { display:flex; width:160px; position:absolute; right:5%; margin-top:25px;}
+.press .inner .more span {position:absolute; top:15px;}
+.wrap .inner p.subTit {font-size:27px; font-weight:bold; font-weight:500;}
+.Recruit .inner .mainTit .more {top:200px;}
+
+/* hover */
+.wrap .inner .more:before {content:''; width: 45px; height:45px; background:#000; position: absolute; right: 0; top:0px;  z-index:-1; transition:0.3s; border-radius:50px; }
+.wrap .inner .more:hover:before {width:100%; transition: all 0.5s; } /*마우스 올릴때 효과*/
+.wrap .inner .more:hover {color:#fff;}
+
+/* project */
+.project .inner {padding:0px 100px; font-family: "Poppins";}
+.project .inner .top {display: flex; justify-content:space-between; margin-bottom:60px;}
+.project .inner .top .right {display: flex; width:350px; justify-content:space-between; font-weight:500;}
+.project .inner .top .right li {display: flex; align-items:flex-end; width:100%; justify-content:left;}
+.project .inner .top .right li:nth-child(2), .project .inner .top .right li:nth-child(3) {color:#666666;}
+.project .inner .bottom img {width:100%; margin-bottom:20px;}
+.project .inner .bottom ul {display: flex; justify-content:space-between; flex-wrap:wrap; }
+.project .inner .bottom ul li {margin-bottom:150px;}
+.project .inner .bottom p {font-weight:500;}
+.project .inner .bottom p:nth-child(3) {font-size:20px;}
+.project .inner .bottom p:nth-child(4) {font-size:20px;}
+
+/* press */
+.press .inner {padding:220px 100px 0px;}
+.press .inner .top {margin-bottom:50px; display: flex; justify-content: space-between;}
+.press .inner .top .more {align-items:flex-end;}
+.press .inner .bottom { display: flex; overflow-x:scroll; cursor: grab; height:250px;}
+.press .inner .bottom li { margin-right:30px;  height:130px; }
+.press .inner .bottom li a {display: block; width:100%; height: 100%; padding:35px 0px 0px; overflow: hidden; margin-bottom:20px;}
+.press .inner .bottom li a .tit {font-size:21px; width:350px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.press .inner .bottom li .txt {font-size:17px; color:#666; margin:10px 0px 20px;
+    text-overflow: ellipsis; /* 긴글 ...표시 */
+    display: -webkit-box; /*효과 지정*/
+    -webkit-line-clamp: 2; /* 최대 2줄까지만 표시 */
+    -webkit-box-orient: vertical; /* 수직 방향 */
+    margin: 10px 0 20px; 
+}
+.press .inner .bottom li .date {font-size:17px; color:#666;}
+
+/* Recruit */
+.Recruit .inner .slide {
+    width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+    box-sizing: border-box;
+    margin-top:200px;
+  }
+.Recruit .inner .slide p {
+    display: inline-block;
+    animation: marquee 37s linear infinite;
+    text-transform:uppercase;
+    font-weight:500;
+    font-family:"Cormorant Garamond", serif;
+    font-size:240px; 
+  }
+.Recruit .inner img {width: 100%; margin-bottom:40px;}
+.Recruit .inner .bottom {position:relative; color:#fff;}
+.Recruit .inner .mainTit {position: absolute; top:35%; left: 5%;}
+.Recruit .inner .mainTit p {font-size:48px; font-weight:bold;}
+
+/* footer */
+footer { padding:0px 100px;}
+footer .inner {display: flex; justify-content: space-between; padding:30px 0px 50px; border-top:1px solid #999;}
+footer .inner .address {display: flex; justify-content: space-between; width:75%; position: relative; }
+footer .inner .address .left {display: flex; justify-content:space-between; line-height:35px;}
+footer .inner .address .left ul { width:150px; }
+footer .inner .address .left ul:nth-child(1) li {list-style:disc;}
+footer .inner .address .left ul:nth-child(2) li {color:#666; width: 300px}
+footer .inner .address p {color:#666;}
+
+/* 텍스트 효과 */
+@keyframes marquee {
+    0% {transform: translateX(0%);}
+    100% {transform: translateX(-100%);}
+    }
+
+/* animation */
+@keyframes slideUp {
+    0% {opacity:0; transform:translateY(100px);}
+    30% {opacity:0; transform:translateY(100px);}
+}
+
+@keyframes slideLeft {
+    0% {opacity:0; transform:translateX(100px);}
+    30% {opacity:0; transform:translateX(100px);}
+}
+
+/* splitting */
+.motion .char { display: inline-block;
+    animation: slideUp 1.5s cubic-bezier(.10, 0, .10, 1) both;
+    animation-delay: calc(60ms * var(--char-index)); 
+}
+.inner h2 {animation-name:slideUp; animation-duration:1s;}
+.visual .inner h2 div:last-child {animation-duration:2s;}
+.inner.motion h3 {animation-name:slideUp; animation-duration:1s;}
+.overview .inner.motion .mainTit {animation-duration:1s;}
+.overview .inner.motion p.txt {animation-name:slideUp; animation-duration:2s;}
+.overview .inner.motion .more {animation-name:slideUp; animation-duration:2.5s;}
+.project .inner.motion h3 {animation-name:slideUp; animation-duration:1s;}
+.project .inner.motion .subTit {animation-name:slideUp; animation-duration:1.5s;}
+.project .inner.motion .right {animation-name:slideUp; animation-duration:1.5s;}
+.project .inner.motion .bottom li {animation-name:slideUp; animation-duration:2.5s;}
+.project .inner.motion .bottom div {animation-name:slideUp; animation-duration:5s;}
+.press .inner.motion .subTit {animation-name:slideUp; animation-duration:1.5s;}
+.press .inner.motion .more {animation-name:slideUp; animation-duration:1.5s;}
+.press .inner.motion .bottom {animation-name:slideUp; animation-duration:2s;}
+.Recruit .inner.motion .bottom .mainTit p {animation-name:slideUp; animation-duration:1.5s;}
+.Recruit .inner.motion .bottom .mainTit .more {animation-name:slideUp; animation-duration:2s;}
+.overview .inner.motion .right li {animation-name:slideLeft; animation-duration:1s;}
+.overview .inner.motion .right li:last-child  {animation-name:slideLeft; animation-duration:1.5s;}
+
+/* Top btn */
+.topBtn {background:#000; width: 45px; height: 45px; color:#fff; position:fixed; right:2.9%; bottom:10%; border-radius:50%; background-repeat: no-repeat; line-height:45px; text-align:center; display: none;}
+
+
+/* 반응형 */
+/* 1400px ~ 1025px */
+@media screen and (max-width:1400px){
+    .innerheader .gnb {opacity:0;}
+    .visual h2 {font-size:80px;}
+    .overview .inner {padding:200px 70px 200px;}
+    .overview .inner .left h2 {font-size:80px; margin:30px 0;}
+    .overview .inner .right {width:50%;}
+    .overview .inner .right li {width:49%;}
+    .overview .inner .right li img {width:100%; object-fit: cover;}
+    .project .inner .bottom ul {width:100%; }
+    .project .inner .bottom ul li {width:45%;}
+    .Recruit .inner .slide p {font-size:200px;}
+    .Recruit .inner.motion .bottom .mainTit p { width:100%;}
+    footer {padding:0 50px;}
+    footer .inner {flex-wrap: wrap;}
+    footer .inner .img { width: 100%; margin-bottom:10px;}
+    footer .inner .address {width: 78%; }
+    footer .inner .address .left { width:50%; position:absolute; left:20px;}
+    footer .inner .address p { position:absolute; top:130px; padding:20px 0;}
+    footer .inner .address .left ul:last-child {width:350px; }
+    footer .inner .address .left ul:last-child li { width: 400px;}
+    footer .inner .address .left ul li {width:150px; }
+    .Recruit .inner .bottom img { width:100%; height:700px; object-fit: cover;}
+} 
+
+/* 1024px ~ 769px */
+@media screen and (max-width:1024px){
+    .innerheader .gnb {display:none;}
+    .innerheader, .visual .inner, .project .inner, .press .inner, footer {padding:40px 40px;}
+    .visual .inner { padding:30px 0px;}
+    .visual h2,{font-size:6vw; padding:0 0 50px 60px;}
+    .overview .inner .left h2 { width:100%; padding:0; }
+    .overview .inner {flex-wrap: wrap; padding:100px 40px;}
+    .overview .inner .left {width: 100%; margin-bottom:40px;}
+    .overview .inner .right { width: 100%;}
+    .wrap .inner p.subTit { width: 100%;}
+    .Recruit .inner {margin-bottom:30px;}
+    .Recruit .inner .bottom img { width:100%; height:700px; object-fit: cover;}
+    .Recruit .inner .mainTit p {width:85%;}
+    .Recruit .inner .slide p {font-size:200px;}
+    .Recruit .inner img {margin-bottom:0;}
+    .press .inner {margin-top:300px;}
+    footer .inner {flex-wrap: wrap;}
+    footer .inner .img { width: 100%; margin-bottom:10px;}
+    footer .inner .address {width: 100%;}
+    footer .inner .address .left { width: 60%; position:absolute; left:20px; }
+    footer .inner .address p { position:absolute; top:150px; padding:20px 0;}
+    footer .inner .address .left ul {width:100%;}
+    .Recruit .inner .mainTit .more {top:230px;}
+    
+}
+
+/* 768px ~ 501px */
+@media screen and (max-width:768px){
+    .innerheader .gnb {display:none;}
+    .visual video {
+        width: 100%;
+        height: 600px;
+        object-fit: cover; /* 비율 유지하며 잘림 허용 */
+    }
+    .innerheader {padding:10px 20px;}
+    .innerheader .logo img {height:20px;}
+    .innerheader .right img {opacity:0;}
+    .innerheader .right li a:after {
+        content: '';
+        background: #000;
+        width: 30px;
+        height: 3px;
+        position: absolute;
+        right:0%;
+        top: 25px;
+        display: block;
+    }
+    .innerheader .right li:nth-child(2) a:after {
+        content: '';
+        background: #000;
+        width: 30px;
+        height: 3px;
+        position: absolute;
+        right:0%;
+        top: 35px;
+        display: block;
+    }
+    .innerheader .right {width: 200px;}
+    .innerheader .right li a {font-size:14px;}
+    .innerheader .right li a::before {
+        content: '';
+        background: #000;
+        width: 5px;
+        height: 5px;
+        border-radius: 50%;
+        position: absolute;
+        left:40%;
+        top: 28px;
+        display: block;
+    }
+    .visual h2,.overview .inner .left h2, .overview .inner .left h2  {font-size:10vw;}
+    .visual .inner h2{ padding:30px 30px;}
+    .overview .inner .left h2 { width:100%; padding:0; }
+    .overview .inner {flex-wrap: wrap; padding:100px 40px;}
+    .overview .inner .left {width: 100%; margin-bottom:40px;}
+    .overview .inner .right { width: 100%;}
+
+    .project .inner .top {flex-wrap: wrap;}
+    .project .inner .top .subTit {width:300px;}
+    .project .left {width: 50%; margin-bottom:30px;}
+    .project .right {width: 100%;}
+    .project .inner .bottom ul li {width: 100%; }
+    .project .inner .bottom ul li img {width: 100%; height:35vh; object-fit: cover;}
+
+    .Recruit .inner img {margin-bottom: 0;}
+    .Recruit .inner .slide p {font-size:80px; margin-bottom:30px;}
+    .Recruit .inner .bottom img {width: 100%; height:80%; height:55vh; object-fit: cover;}
+    .Recruit .inner .mainTit {width:90%;}
+    .Recruit .inner .mainTit .more {top:150px}
+    .Recruit .inner .mainTit p {font-size:27px;}
+    .Recruit .inner .more {top:130px;}
+
+    footer {padding:0 40px;}
+    footer .inner {padding:20px 0;}
+    footer .inner .img img{height:20px; margin-bottom: 10px;}
+    footer .inner .address {font-size:14px;}
+    footer .inner .address .left {line-height:1.9;}
+    footer .inner .address p {top:100px;}
+    
+    
+}
+
+/* 500px이하 */
+@media screen and (max-width:500px){
+    .innerheader .gnb {display:none;}
+    .innerheader .right li a::before {
+        content: '';
+        background: #000;
+        width: 5px;
+        height: 5px;
+        border-radius: 50%;
+        position: absolute;
+        left: 40%;
+        top: 28px;
+        display: block;
+    }
+    .visual .inner {padding:50px 0;}
+    .visual video {
+        width: 100%;
+        height: 600px;
+        object-fit: cover; /* 비율 유지하며 잘림 허용 */
+      }
+      .project .inner .top .subTit {width:300px;}
+      .project .left {width: 90%; margin-bottom:50px;}
+      .press .inner {padding:0px 20px;}
+      .press .inner .top .more {display: none;}
+      
+      .Recruit .inner .slide {margin-top:150px;}
+      .Recruit .inner .more {top:155px;}
+      .Recruit .inner .mainTit p { width: 100%;}
+      footer {padding:0 20px;}
+      footer .inner .address .left {line-height:1.5; width: 95%;}
+      footer .inner .address p {top:90px;}
+      .Recruit .inner .mainTit .more {top:200px}
+      .project .inner .top { width: 80%;}
+      
+}
